@@ -21,3 +21,4 @@ venv/
 ENV/
 .vscode/
 .idea/
+.agent
