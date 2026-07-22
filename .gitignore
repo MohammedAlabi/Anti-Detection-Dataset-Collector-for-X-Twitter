@@ -1,0 +1,23 @@
+# Authentication session file
+storage_state.json
+
+# Environment variables & local configs
+.env
+config/settings.env
+
+# Data & Media outputs
+data/*.csv
+data/state.json
+media/
+logs/*.log
+
+# Python / IDE cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.vscode/
+.idea/

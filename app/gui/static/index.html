@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X Dataset Collector - Control Dashboard</title>
+    <!-- Google Fonts Cairo & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Enterprise Navigation Header -->
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo-mark">X</div>
+            <div class="brand-info">
+                <h1>X Dataset Collector</h1>
+                <span class="version-tag">Enterprise Edition v2.0</span>
+            </div>
+        </div>
+
+        <!-- Session Status & Action Container -->
+        <div class="nav-session" id="navSession">
+            <!-- Dynamically populated via JS -->
+            <button id="btnNavLogin" class="btn btn-primary" onclick="triggerLogin()">
+                تسجيل الدخول بالمتصفح
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="container">
+
+        <!-- Unauthenticated Alert Banner (Visible when session is missing) -->
+        <div id="loginBanner" class="alert-banner warning-banner hidden">
+            <div class="alert-content">
+                <div class="alert-title">تنبيه: جلسة التوثيق غير متوفرة</div>
+                <p>يرجى النقر على زر "تسجيل الدخول بالمتصفح" أولاً لإنشاء جلسة توثيق في المتصفح وحفظها قبل بدء جلب البيانات.</p>
+            </div>
+            <button class="btn btn-primary btn-sm" onclick="triggerLogin()">تسجيل الدخول الان</button>
+        </div>
+
+        <!-- Session Expired Alert Banner (Visible when session has no auth cookies) -->
+        <div id="expiredBanner" class="alert-banner danger-banner hidden">
+            <div class="alert-content">
+                <div class="alert-title">تحذير: انتهت صلاحية الجلسة</div>
+                <p>ملف الجلسة موجود لكنه لا يحتوي على بيانات توثيق صالحة. يرجى إعادة تسجيل الدخول لتجديد الجلسة واستئناف العمل.</p>
+            </div>
+            <button class="btn btn-danger btn-sm" onclick="triggerLogin()">تجديد الجلسة الآن</button>
+        </div>
+        
+        <!-- Live Analytics Metric Cards Grid -->
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-header">
+                    <span class="stat-title">إجمالي التغريدات</span>
+                </div>
+                <div class="stat-value" id="valTotalTweets">0</div>
+                <div class="stat-footer" id="sizeTweets">tweets.csv: 0 KB</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header">
+                    <span class="stat-title">إجمالي الردود</span>
+                </div>
+                <div class="stat-value" id="valTotalReplies">0</div>
+                <div class="stat-footer" id="sizeReplies">replies.csv: 0 KB</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header">
+                    <span class="stat-title">الحسابات المستهدفة</span>
+                </div>
+                <div class="stat-value" id="valTotalUsers">0</div>
+                <div class="stat-footer" id="listUsers">لا توجد حسابات مجمعة</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header">
+                    <span class="stat-title">سجلات الوسائط المكتشفة</span>
+                </div>
+                <div class="stat-value" id="valTotalMedia">0</div>
+                <div class="stat-footer" id="valMediaDownloaded">المنزلة محلياً: 0 | الروابط: 0</div>
+            </div>
+        </section>
+
+        <!-- Configuration Form & Live Console Grid -->
+        <section class="workspace-grid">
+            
+            <!-- Scraper Control Panel -->
+            <div class="panel glass-panel">
+                <div class="panel-header">
+                    <h2>إعدادات الجلب والتحكم</h2>
+                </div>
+                <form id="scrapeForm" onsubmit="event.preventDefault(); startScraping();">
+                    <div class="form-group">
+                        <label for="inputUsernames">اسم الحساب المستهدف (target_username):</label>
+                        <input type="text" id="inputUsernames" class="form-control" placeholder="مثال: target_username أو OpenAI, WHO" required>
+                        <small class="form-text">يمكنك تمرير حساب واحد أو أكثر مفصولة بفاصلة.</small>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group col">
+                            <label for="inputLimit">الحد الأقصى للتغريدات:</label>
+                            <input type="number" id="inputLimit" class="form-control" placeholder="مثال: 50" min="1">
+                        </div>
+                        <div class="form-group col">
+                            <label for="selectLang">لغة المحتوى المفضلة:</label>
+                            <select id="selectLang" class="form-control">
+                                <option value="ar">العربية (Arabic)</option>
+                                <option value="en">الإنجليزية (English)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row options-row">
+                        <label class="toggle-control">
+                            <input type="checkbox" id="checkSaveMedia" checked>
+                            <span class="toggle-slider"></span>
+                            <span class="toggle-label">تنزيل وتخزين ملفات الميديا محلياً (Save Media)</span>
+                        </label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" id="btnStartScrape" class="btn btn-primary btn-block">
+                            بدء عملية جلب البيانات
+                        </button>
+                        <div class="action-row">
+                            <button type="button" onclick="triggerCleanUser()" class="btn btn-warning-outline col">
+                                تنظيف بيانات الحساب المحدد
+                            </button>
+                            <button type="button" onclick="triggerCleanAll()" class="btn btn-danger-outline col">
+                                تنظيف كلي ومسح شامل
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Live Output Console Panel -->
+            <div class="panel glass-panel terminal-panel">
+                <div class="panel-header">
+                    <h2>سجلات التشغيل المباشرة (Live Logs)</h2>
+                    <span id="statusIndicator" class="status-tag idle">خامل</span>
+                </div>
+                <div class="terminal-body" id="terminalLogs">
+                    <div class="log-line system">[النظام] جاهز للبدء. حدد الإعدادات ثم اضغط بدء جلب البيانات.</div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Interactive Dataset Viewer Table -->
+        <section class="panel glass-panel table-panel">
+            <div class="panel-header table-header">
+                <h2>عارض وتصدير جداول البيانات (Dataset Viewer & Export)</h2>
+                <div class="table-controls">
+                    <div class="tabs">
+                        <button class="tab-btn active" onclick="switchTable('tweets')">التغريدات (Tweets)</button>
+                        <button class="tab-btn" onclick="switchTable('replies')">الردود (Replies)</button>
+                        <button class="tab-btn" onclick="switchTable('users')">الحسابات (Users)</button>
+                        <button class="tab-btn" onclick="switchTable('media')">الوسائط (Media)</button>
+                    </div>
+                    <div class="export-actions">
+                        <button class="btn btn-secondary btn-sm" onclick="exportCurrentTable()">
+                            تنزيل الجدول (Export CSV)
+                        </button>
+                        <button class="btn btn-secondary btn-sm" onclick="exportSummaryJSON()">
+                            ملخص التقرير (Summary JSON)
+                        </button>
+                    </div>
+                    <div class="search-box">
+                        <input type="text" id="tableSearch" class="form-control" placeholder="بحث في السجلات..." oninput="debounceSearch()">
+                    </div>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table id="dataTable" class="custom-table">
+                    <thead id="tableHead">
+                        <tr><th>جاري تحميل الجدول...</th></tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <tr><td>لا توجد بيانات للعرض حالياً.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-pagination">
+                <span id="pageInfo">الصفحة 1 من 1</span>
+                <div class="page-buttons">
+                    <button class="btn btn-sm btn-secondary" id="btnPrevPage" onclick="changePage(-1)">السابق</button>
+                    <button class="btn btn-sm btn-secondary" id="btnNextPage" onclick="changePage(1)">التالي</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

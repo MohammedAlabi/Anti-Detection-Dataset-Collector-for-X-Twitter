@@ -1,0 +1,166 @@
+Copyright (c) 2024–2026 Eng. Mohammed Ahmed Faisal Al-Abi
+All Rights Reserved.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PROPRIETARY SOFTWARE LICENSE — X (Twitter) Dataset Collector
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+OWNER & AUTHOR
+  Name    : Eng. Mohammed Ahmed Faisal Al-Abi
+  Email   : eng.mohammedalabi@gmail.com
+  LinkedIn: https://www.linkedin.com/in/mohammed-al-abi-8a6149424
+  GitHub  : https://github.com/MohammedAlabi
+  Instagram: https://www.instagram.com/eng.mohammedalabi/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. GRANT OF LICENSE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This software and all associated source code, documentation, assets, and
+configuration files (collectively "the Software") are the exclusive
+intellectual property of Eng. Mohammed Ahmed Faisal Al-Abi ("the Author").
+
+You are granted a limited, non-exclusive, non-transferable, revocable
+license to:
+
+  (a) Use the Software for personal, educational, or non-commercial
+      research purposes only.
+
+  (b) Study and learn from the source code for private educational purposes.
+
+  (c) Reference, cite, or quote portions of the Software with proper
+      attribution to the Author in academic, research, or educational works.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2. RESTRICTIONS — WHAT YOU MAY NOT DO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Unless you have received explicit prior written permission from the Author,
+you are strictly prohibited from:
+
+  (a) Copying, reproducing, or distributing the Software or any portion
+      thereof, in whole or in part, through any medium or channel.
+
+  (b) Modifying, adapting, translating, reverse engineering, decompiling,
+      or disassembling the Software.
+
+  (c) Creating derivative works based on the Software.
+
+  (d) Sublicensing, selling, renting, leasing, lending, or otherwise
+      commercially exploiting the Software or any part thereof.
+
+  (e) Removing, altering, or obscuring any copyright, trademark, or
+      proprietary notices in the Software.
+
+  (f) Deploying, hosting, or operating the Software as a service (SaaS,
+      API, or otherwise) for third-party users without written consent.
+
+  (g) Using the Software in any manner that violates applicable laws,
+      including but not limited to the Terms of Service of X (Twitter),
+      data protection regulations (GDPR, CCPA), or any other jurisdiction-
+      specific regulations.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3. FAIR USE PROVISIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The following constitute permitted fair use of the Software, provided
+proper attribution is given to the Author:
+
+  (a) ACADEMIC RESEARCH: Use in non-commercial, peer-reviewed academic
+      research or university coursework with proper citation.
+
+  (b) EDUCATIONAL DEMONSTRATIONS: Demonstrating the Softwares capabilities
+      in educational settings (classrooms, workshops, tutorials) without
+      redistribution of the source code.
+
+  (c) PORTFOLIO REFERENCE: Mentioning or citing this project in personal
+      portfolios, CVs, or professional profiles, with a link to the
+      original repository.
+
+  (d) CODE REVIEW: Reviewing and providing feedback on the source code
+      for quality, security, or architecture analysis purposes.
+
+  (e) PERSONAL DATASET COLLECTION: Collecting data for personal AI model
+      training or research, subject to compliance with all applicable laws
+      and platform Terms of Service.
+
+For all fair use cases, proper attribution MUST include:
+  - Author name: Eng. Mohammed Ahmed Faisal Al-Abi
+  - Project name: X (Twitter) Dataset Collector
+  - Source: https://github.com/MohammedAlabi
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4. INTELLECTUAL PROPERTY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+All intellectual property rights in and to the Software, including but not
+limited to:
+  - Source code and algorithms
+  - System architecture and design patterns
+  - User interface designs and workflows
+  - Documentation and technical specifications
+
+...are and shall remain the exclusive property of the Author. No title or
+ownership of any intellectual property is transferred to you under this
+license or by any other means.
+
+The name "X (Twitter) Dataset Collector" and any associated logos or
+branding are proprietary identifiers of the Author and may not be used
+without prior written permission.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5. DISCLAIMER OF WARRANTIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6. ETHICAL USE & COMPLIANCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Users of this Software are solely responsible for ensuring their use
+complies with:
+
+  - X (Twitter) Terms of Service: https://twitter.com/en/tos
+  - X (Twitter) Privacy Policy: https://twitter.com/en/privacy
+  - The European General Data Protection Regulation (GDPR)
+  - The California Consumer Privacy Act (CCPA)
+  - All applicable local, national, and international laws
+
+The Author expressly disclaims any responsibility for misuse of this
+Software or any violations of third-party terms, laws, or regulations
+committed by users.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+7. TERMINATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This license is effective until terminated. Your rights under this license
+will terminate automatically, without notice, if you fail to comply with
+any of its terms and conditions. Upon termination, you must immediately
+cease all use of the Software and destroy all copies in your possession.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+8. PERMISSION REQUESTS & CONTACT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+For permissions beyond the scope of this license, commercial licensing
+inquiries, or any other questions, contact the Author:
+
+  Email    : eng.mohammedalabi@gmail.com
+  LinkedIn : https://www.linkedin.com/in/mohammed-al-abi-8a6149424
+  GitHub   : https://github.com/MohammedAlabi
+  Instagram: https://www.instagram.com/eng.mohammedalabi/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Copyright (c) 2024-2026 Eng. Mohammed Ahmed Faisal Al-Abi
+  All Rights Reserved.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
